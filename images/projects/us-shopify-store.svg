@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" font-family="Inter, Arial, sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4f46e5"/><stop offset="1" stop-color="#7c3aed"/></linearGradient></defs>
+<rect width="1280" height="800" fill="url(#g)"/>
+<circle cx="1090" cy="150" r="260" fill="#ffffff" opacity=".08"/><circle cx="1180" cy="700" r="180" fill="#ffffff" opacity=".08"/>
+<g transform="translate(90 150) scale(7)" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M3 4h2l2.5 11h11L21 8H6"/></g>
+<text x="90" y="490" font-size="84" font-weight="700" fill="#ffffff" letter-spacing="-2">US Shopify store</text>
+<text x="92" y="560" font-size="38" fill="#ffffff" opacity=".85">Online store for the US market</text>
+</svg>
